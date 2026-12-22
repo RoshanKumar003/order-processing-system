@@ -1,0 +1,30 @@
+# Backend
+target/
+*.class
+
+# Frontend
+node_modules/
+dist/
+
+# IntelliJ
+.idea/
+*.iml
+.run/
+
+# Privacy and passwords
+.env
+.env.*
+!.env.example
+application-local.properties
+application-secret.properties
+*.pem
+*.key
+*.p12
+*.jks
+
+# Logs
+*.log
+
+# Windows
+Thumbs.db
+.DS_Store/frontend/order-processing-frontend/
