@@ -28,3 +28,4 @@ application-secret.properties
 # Windows
 Thumbs.db
 .DS_Store/frontend/order-processing-frontend/
+/frontend/order-processing-frontend/
